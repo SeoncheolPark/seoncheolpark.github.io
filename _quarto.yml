@@ -28,8 +28,10 @@ website:
     right: 
       - icon: mortarboard-fill
         href: https://scholar.google.co.kr/citations?user=jvWN_HIAAAAJ&hl=ko
+        target: _blank
       - icon: github
         href: https://github.com/SeoncheolPark
+        target: _blank
   page-footer: "© Copyright 2026, Seoncheol Park"
 format:
   html:
