@@ -92,7 +92,7 @@ I am an Assistant Professor at the [Department of Mathematics](http://math.hanya
 
 1. H. Park, **S. Park** and J. Kim${}^\ast$ (2026+). [Expectile-based probabilistic forecasting for spatio-temporal river network data.](https://www.sciencedirect.com/science/article/pii/S0169207025001207) *International Journal of Forecasting*, In Press. (I contributed equally to this work as joint first authors.)
 
-1. S. Lim${}^{\ast\ast}$ and **S. Park**${}^\ast$ (2026). [Adaptive boosting on linear network.](https://www.sciencedirect.com/science/article/pii/S2211675326000655) *Spatial Statistics*, **74**, 101017.
+1. S. Lim${}^{\ast\ast}$ and **S. Park**${}^\ast$ (2026). [Adaptive boosting on linear networks.](https://www.sciencedirect.com/science/article/pii/S2211675326000655) *Spatial Statistics*, **74**, 101017.
 
 1. J. Kwon and **S. Park**${}^\ast$ (2026). [Characterizing local hazard scales of lightning strokes via nonparametric spatio-temporal Hawkes processes.](https://link.springer.com/article/10.1007/s00477-026-03249-4) *Stochastic Environmental Research and Risk Assessment*, **40(6)**, 138.
 
