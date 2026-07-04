@@ -566,6 +566,8 @@ I am an Assistant Professor at the #link("http://math.hanyang.ac.kr/")[Departmen
 
 - Journal of the Korean Statistical Society
 
+- Journal of the Royal Statistical Society: Series C
+
 - Scientific Reports
 
 - Stochastic Environmental Research and Risk Assessment

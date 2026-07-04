@@ -257,6 +257,8 @@ I am an Assistant Professor at the [Department of Mathematics](http://math.hanya
 
 -   Journal of the Korean Statistical Society
 
+-   Journal of the Royal Statistical Society: Series C
+
 -   Scientific Reports
 
 -   Stochastic Environmental Research and Risk Assessment
