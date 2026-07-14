@@ -510,6 +510,8 @@ I am an Assistant Professor at the #link("http://math.hanyang.ac.kr/")[Departmen
 == With My Students
 <with-my-students>
 #block[
++ Development of an R Package for longitudinal omics data analysis, #emph[33rd International Biometric Conference], Seoul, Korea, July 2026.
+
 + Development of an R package for the analysis of longitudinal omics data expression (종단 오믹스 자료 발현 분석을 위한 R 패키지 개발, with Haju Kang), #emph[2025 The Korean Statistical Society Winter Conference], Seoul, Korea, December 2025.
 
 + Adaptive boosting on linear networks (with Seungyeon Lim), #emph[2025 The Korean Statistical Society Summer Conference], Gyeongju, Korea, June 2025.

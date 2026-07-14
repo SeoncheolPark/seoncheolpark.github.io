@@ -12,6 +12,7 @@ draft: false
 past, ongoing, forthcoming
 -->
 ```
+
 # Background
 
 - [금강 유역에서 관찰된 총유기탄소 자료](https://academic.oup.com/jrsssc/article/71/2/467/7033928), [신경계의 수상돌기 자료](https://academic.oup.com/jrsssc/article/63/5/673/7073251) 와 같이 우리 주변에서 네트워크 위에서 관찰된 자료들은 많이 존재함
@@ -34,10 +35,16 @@ past, ongoing, forthcoming
 
 # Publications
 
-1. **S. Park** and H-S. Oh${}^\ast$ (2022). [Lifting scheme for streamflow data in river networks.](https://rss.onlinelibrary.wiley.com/doi/10.1111/rssc.12542) *Journal of the Royal Statistical Society: Series C (Applied Statistics)*, **71(2)**, 467--490.
+1. H. Park, **S. Park** and J. Kim${}^\ast$ (2026+). [Expectile-based probabilistic forecasting for spatio-temporal river network data.](https://www.sciencedirect.com/science/article/pii/S0169207025001207) *International Journal of Forecasting*, In Press. (I contributed equally to this work as joint first authors.)
+
+1. S. Lim${}^{\ast\ast}$ and **S. Park**${}^\ast$ (2026). [Adaptive boosting on linear networks.](https://www.sciencedirect.com/science/article/pii/S2211675326000655) *Spatial Statistics*, **74**, 101017.
+
+1.  **S. Park** and H-S. Oh${}^\ast$ (2022). [Lifting scheme for streamflow data in river networks.](https://rss.onlinelibrary.wiley.com/doi/10.1111/rssc.12542) *Journal of the Royal Statistical Society: Series C (Applied Statistics)*, **71(2)**, 467--490.
 
 # Presentations
 
-1.  **S. Lim**${}^{\ast\ast}$ and **S. Park**${}^\ast$. Adaptive Boosting on Linear Networks, *2025 한국통계학회 하계학술대회*,  The-K호텔 경주, 대한민국, June 2025.
+1. Adaptive boosting on linear networks, [*IMS Asia Pacific Rim Meeting 2026*](https://ims-aprm2026.sta.cuhk.edu.hk/program/invited-paper-sessions), Hong Kong, Hong Kong, June 2026.
 
-2. **S. Back**${}^{\ast\ast}$, **M.-H. Han**${}^{\ast\ast}$ and **S. Park**${}^\ast$. [Clustering of Mountain Hiking GPS-Trajectory Data](https://webpageprodvm.ntu.edu.tw/IASC-ARS_Interim_2024/cp.aspx?n=190889), *IASC-ARS Interim Conference 2024*, Taipei, Taiwan, December 2024.
+1.  **S. Lim**${}^{\ast\ast}$ and **S. Park**${}^\ast$. Adaptive Boosting on Linear Networks, *2025 The Korean Statistical Society Summer Conference*, Gyeongju, Korea, June 2025.
+
+2.  **S. Back**${}^{\ast\ast}$, **M.-H. Han**${}^{\ast\ast}$ and **S. Park**${}^\ast$. [Clustering of Mountain Hiking GPS-Trajectory Data](https://webpageprodvm.ntu.edu.tw/IASC-ARS_Interim_2024/cp.aspx?n=190889), *IASC-ARS Interim Conference 2024*, Taipei, Taiwan, December 2024.
