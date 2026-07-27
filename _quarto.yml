@@ -21,10 +21,8 @@ website:
       - students.qmd
       - text: "Courses"
         menu:
-        - text: "Sataistical Methods for Data Analysis (2025 Fall)"
+        - text: "Sataistical Methods for Data Analysis (2026 Fall)"
           href: https://seoncheolpark.github.io/course-compstat
-        - text: "Statistical Data Science (2025 Fall)"
-          href: https://seoncheolpark.github.io/course-ml
     right: 
       - icon: mortarboard-fill
         href: https://scholar.google.co.kr/citations?user=jvWN_HIAAAAJ&hl=ko
