@@ -572,6 +572,8 @@ I am an Assistant Professor at the #link("http://math.hanyang.ac.kr/")[Departmen
 
 - Scientific Reports
 
+- Spatial Statistics
+
 - Stochastic Environmental Research and Risk Assessment
 
 - Theoretical and Applied Climatology

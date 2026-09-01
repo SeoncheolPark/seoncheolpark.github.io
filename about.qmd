@@ -263,6 +263,8 @@ I am an Assistant Professor at the [Department of Mathematics](http://math.hanya
 
 -   Scientific Reports
 
+-   Spatial Statistics
+
 -   Stochastic Environmental Research and Risk Assessment
 
 -   Theoretical and Applied Climatology
