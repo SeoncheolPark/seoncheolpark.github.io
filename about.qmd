@@ -61,25 +61,25 @@ I am an Assistant Professor at the [Department of Mathematics](http://math.hanya
 
 ## Professional Experiences
 
--   Assistant Professor, [Department of Mathematics](http://math.hanyang.ac.kr/) and [Department of Applied Statistics](http://stat.hanyang.ac.kr/), [Hanyang University](https://www.hanyang.ac.kr/), Seoul, Korea, March 2023 \~
+- Assistant Professor, [Department of Mathematics](http://math.hanyang.ac.kr/) and [Department of Applied Statistics](http://stat.hanyang.ac.kr/), [Hanyang University](https://www.hanyang.ac.kr/), Seoul, Korea, March 2023 \~
 
--   Assistant Professor, [Department of Information Statistics](http://stat.chungbuk.ac.kr), [Chungbuk National University](http://www.cbnu.ac.kr), Cheongju, Korea, March 2021 \~ February 2023.
+- Assistant Professor, [Department of Information Statistics](http://stat.chungbuk.ac.kr), [Chungbuk National University](http://www.cbnu.ac.kr), Cheongju, Korea, March 2021 \~ February 2023.
 
--   Post-Doctoral Research Fellow, [Pacific Climate Impacts Consortium](https://www.pacificclimate.org/), [University of Victoria](https://www.uvic.ca), Victoria, British Columbia, Canada, August 2019 \~ January 2021.
+- Post-Doctoral Research Fellow, [Pacific Climate Impacts Consortium](https://www.pacificclimate.org/), [University of Victoria](https://www.uvic.ca), Victoria, British Columbia, Canada, August 2019 \~ January 2021.
 
 ## Education
 
--   Ph.D., Statistics, [Seoul National University](http://www.snu.ac.kr), Seoul, Korea, 2019.
+- Ph.D., Statistics, [Seoul National University](http://www.snu.ac.kr), Seoul, Korea, 2019.
 
--   B.S., Mathematical Sciences (Double Major with Management Sciences), [KAIST](http://www.kaist.ac.kr), Daejeon, Korea, 2013.
+- B.S., Mathematical Sciences (Double Major with Management Sciences), [KAIST](http://www.kaist.ac.kr), Daejeon, Korea, 2013.
 
 ## Research Interests
 
--   Spatio-temporal data analysis and extreme value statistics, application to environmental and public health data
+- Spatio-temporal data analysis and extreme value statistics, application to environmental and public health data
 
 ## Academic Works
 
-::: panel-tabset
+::::::: panel-tabset
 ## Publications
 
 ### International Journal Papers
@@ -87,41 +87,41 @@ I am an Assistant Professor at the [Department of Mathematics](http://math.hanya
 (${}^\ast$: Corresponding author, and ${}^{\ast\ast}$: Students I supervised)
 
 ::: {}
+1. K. Kim, S. Park, H-Y. Shin, J. Choi, J. Ha, J. Kim, Y. Kwon, **S. Park** and S. Kang${}^\ast$ (2026+). Extremal PCA-Based Synthetic Event Generation for the Inference of Extreme Precipitation. *Extremes*, Accepted for publication.
 
-1. M. Kim${}^{\ast\ast}$, S. Lim${}^{\ast\ast}$, J. Jeon and **S. Park**${}^\ast$ (2026+). Anomaly detection followed by fault type classification of functional data on the semiconductor manufacturing process. *Communications for Statistical Applications and Methods*, Accepted for publication.
+1.  M. Kim${}^{\ast\ast}$, S. Lim${}^{\ast\ast}$, J. Jeon and **S. Park**${}^\ast$ (2026+). Anomaly detection followed by fault type classification of functional data on the semiconductor manufacturing process. *Communications for Statistical Applications and Methods*, Accepted for publication.
 
-1. H. Park, **S. Park** and J. Kim${}^\ast$ (2026+). [Expectile-based probabilistic forecasting for spatio-temporal river network data.](https://www.sciencedirect.com/science/article/pii/S0169207025001207) *International Journal of Forecasting*, In Press. (I contributed equally to this work as joint first authors.)
+1.  H. Park, **S. Park** and J. Kim${}^\ast$ (2026+). [Expectile-based probabilistic forecasting for spatio-temporal river network data.](https://www.sciencedirect.com/science/article/pii/S0169207025001207) *International Journal of Forecasting*, In Press. (I contributed equally to this work as joint first authors.)
 
-1. S. Lim${}^{\ast\ast}$ and **S. Park**${}^\ast$ (2026). [Adaptive boosting on linear networks.](https://www.sciencedirect.com/science/article/pii/S2211675326000655) *Spatial Statistics*, **74**, 101017.
+1.  S. Lim${}^{\ast\ast}$ and **S. Park**${}^\ast$ (2026). [Adaptive boosting on linear networks.](https://www.sciencedirect.com/science/article/pii/S2211675326000655) *Spatial Statistics*, **74**, 101017.
 
-1. J. Kwon and **S. Park**${}^\ast$ (2026). [Characterizing local hazard scales of lightning strokes via nonparametric spatio-temporal Hawkes processes.](https://link.springer.com/article/10.1007/s00477-026-03249-4) *Stochastic Environmental Research and Risk Assessment*, **40(6)**, 138.
+1.  J. Kwon and **S. Park**${}^\ast$ (2026). [Characterizing local hazard scales of lightning strokes via nonparametric spatio-temporal Hawkes processes.](https://link.springer.com/article/10.1007/s00477-026-03249-4) *Stochastic Environmental Research and Risk Assessment*, **40(6)**, 138.
 
-1. B. Lee${}^{\ast\ast}$, H-D. Sou${}^\ast$, **S. Park** and C-R. Park (2026). [Source-context differences in particulate matter removal dynamics of urban forests: evidence from two-year field measurements.](https://doi.org/10.3390/f17050588) *Forests*, **17(5)**, 588.
+1.  B. Lee${}^{\ast\ast}$, H-D. Sou${}^\ast$, **S. Park** and C-R. Park (2026). [Source-context differences in particulate matter removal dynamics of urban forests: evidence from two-year field measurements.](https://doi.org/10.3390/f17050588) *Forests*, **17(5)**, 588.
 
-1. S. Kang, K. Kim, Y. Kwon, S. Park, **S. Park**, H-Y. Shin, J. Kim${}^\ast$ and H-S. Oh (2025). [Semiparametric approaches for the inference of univariate and multivariate extremes.](https://link.springer.com/article/10.1007/s10687-024-00497-x) *Extremes*, **28(1)**, 123--148.
+1.  S. Kang, K. Kim, Y. Kwon, S. Park, **S. Park**, H-Y. Shin, J. Kim${}^\ast$ and H-S. Oh (2025). [Semiparametric approaches for the inference of univariate and multivariate extremes.](https://link.springer.com/article/10.1007/s10687-024-00497-x) *Extremes*, **28(1)**, 123--148.
 
-1. B. Lee${}^{\ast\ast}$, H-D. Sou${}^\ast$, P. Yeon, H. Lee, C-R. Park, S. Choi and **S. Park**${}^\ast$ (2024). [Seasonal characteristics of particulate matter by pollution source type and urban forest type.](https://doi.org/10.3390/app14219988) *Applied Sciences*, **14(21)**, 9988.
+1.  B. Lee${}^{\ast\ast}$, H-D. Sou${}^\ast$, P. Yeon, H. Lee, C-R. Park, S. Choi and **S. Park**${}^\ast$ (2024). [Seasonal characteristics of particulate matter by pollution source type and urban forest type.](https://doi.org/10.3390/app14219988) *Applied Sciences*, **14(21)**, 9988.
 
-1. S. Cho, D-K. Kim, M-C. Song, E. Lee, **S. Park**, D. Chung and J. Ha${}^\ast$ (2024). [Deciphering changes in the incidence of hemorrhagic stroke and cerebral venous sinus thrombosis during the coronavirus disease 2019 pandemic: a nationwide time-series correlation study.](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0301313) *PLOS ONE*, **19(10)**, e0301313.
+1.  S. Cho, D-K. Kim, M-C. Song, E. Lee, **S. Park**, D. Chung and J. Ha${}^\ast$ (2024). [Deciphering changes in the incidence of hemorrhagic stroke and cerebral venous sinus thrombosis during the coronavirus disease 2019 pandemic: a nationwide time-series correlation study.](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0301313) *PLOS ONE*, **19(10)**, e0301313.
 
 1.  H. Lee, D. Kwon, **S. Park**, S-R. Park, , D. Chung and J. Ha${}^\ast$ (2023). [Temporal association between age-specific incidence of Guillain--Barré syndrome and SARS-CoV-2 vaccination; a nationwide time-series correlation study.](https://doi.org/10.24171/j.phrp.2023.0050) *Osong Public Health and Research Perspectives*, **14(3)**, 224--231.
 
-1.  J. Lee${}^{\ast\ast}$ and **S. Park**${}^\ast$ (2023). [Prediction of sharp change of particulate matter in Seoul via quantile mapping.](https://doi.org/10.29220/CSAM.2023.30.3.259) *Communications for Statistical Applications and Methods*, **30(3)**, 259--272.
+1. J. Lee${}^{\ast\ast}$ and **S. Park**${}^\ast$ (2023). [Prediction of sharp change of particulate matter in Seoul via quantile mapping.](https://doi.org/10.29220/CSAM.2023.30.3.259) *Communications for Statistical Applications and Methods*, **30(3)**, 259--272.
 
-1.  B. Lee${}^{\ast\ast}$, P. Yeon and **S. Park**${}^\ast$ (2022). [The factors and relationships influencing urban hiking exercise characteristics after COVID-19 occurrence: at Seoul Metropolitan Area and in their 20s and 30s.](https://www.mdpi.com/1660-4601/19/24/16403) *International Journal of Environmental Research and Public Health*, **19(24)**, 16403.
+1. B. Lee${}^{\ast\ast}$, P. Yeon and **S. Park**${}^\ast$ (2022). [The factors and relationships influencing urban hiking exercise characteristics after COVID-19 occurrence: at Seoul Metropolitan Area and in their 20s and 30s.](https://www.mdpi.com/1660-4601/19/24/16403) *International Journal of Environmental Research and Public Health*, **19(24)**, 16403.
 
-1.  S. Cho, Y-M. Kim, G. Seong, S. Park, **S. Park**, S-E. Lee and Y. Park${}^\ast$ (2022). [Analysis of on-ship transmission through cases of COVID-19 mass outbreak on Republic of Korea Navy Amphibious Warfare ship.](https://doi.org/10.4178/epih.e2022065) *Epidemiology and Health*, **44**, e2022065.
+1. S. Cho, Y-M. Kim, G. Seong, S. Park, **S. Park**, S-E. Lee and Y. Park${}^\ast$ (2022). [Analysis of on-ship transmission through cases of COVID-19 mass outbreak on Republic of Korea Navy Amphibious Warfare ship.](https://doi.org/10.4178/epih.e2022065) *Epidemiology and Health*, **44**, e2022065.
 
-1.  S. Lee, **S. Park** and Y. Lim${}^\ast$ (2022). [Prediction of extreme PM2.5 concentrations via extreme quantile regression.](https://doi.org/10.29220/CSAM.2022.29.3.319) *Communications for Statistical Applications and Methods*, **29(3)**, 319--331.
+1. S. Lee, **S. Park** and Y. Lim${}^\ast$ (2022). [Prediction of extreme PM2.5 concentrations via extreme quantile regression.](https://doi.org/10.29220/CSAM.2022.29.3.319) *Communications for Statistical Applications and Methods*, **29(3)**, 319--331.
 
-1.  **S. Park** and H-S. Oh${}^\ast$ (2022). [Lifting scheme for streamflow data in river networks.](https://rss.onlinelibrary.wiley.com/doi/10.1111/rssc.12542) *Journal of the Royal Statistical Society: Series C (Applied Statistics)*, **71(2)**, 467--490.
+1. **S. Park** and H-S. Oh${}^\ast$ (2022). [Lifting scheme for streamflow data in river networks.](https://rss.onlinelibrary.wiley.com/doi/10.1111/rssc.12542) *Journal of the Royal Statistical Society: Series C (Applied Statistics)*, **71(2)**, 467--490.
 
-1.  J. Kim, **S. Park**${}^\ast$, J. Kwon, Y. Lim and H-S. Oh (2021). [Estimation of spatio-temporal extreme distribution using a quantile factor model.](https://link.springer.com/article/10.1007/s10687-020-00404-0) *Extremes*, **24(1)**, 177--195.
+1. J. Kim, **S. Park**${}^\ast$, J. Kwon, Y. Lim and H-S. Oh (2021). [Estimation of spatio-temporal extreme distribution using a quantile factor model.](https://link.springer.com/article/10.1007/s10687-020-00404-0) *Extremes*, **24(1)**, 177--195.
 
-1.  **S. Park**${}^\ast$, J. Kwon, J. Kim and H-S. Oh (2018). [Prediction of extremal precipitation by quantile regression forests: from SNU Multiscale team.](https://link.springer.com/article/10.1007/s10687-018-0323-y) *Extremes*, **21(3)**, 463--476.
+1. **S. Park**${}^\ast$, J. Kwon, J. Kim and H-S. Oh (2018). [Prediction of extremal precipitation by quantile regression forests: from SNU Multiscale team.](https://link.springer.com/article/10.1007/s10687-018-0323-y) *Extremes*, **21(3)**, 463--476.
 
-1.  **S. Park** and H-S. Oh${}^\ast$ (2017). [Spatio-temporal analysis of particulate matter extremes in Seoul: use of multiscale approach.](http://dx.doi.org/10.1007/s00477-016-1376-6) *Stochastic Environmental Research and Risk Assessment*, **31(9)**, 2401--2414.
-
+1. **S. Park** and H-S. Oh${}^\ast$ (2017). [Spatio-temporal analysis of particulate matter extremes in Seoul: use of multiscale approach.](http://dx.doi.org/10.1007/s00477-016-1376-6) *Stochastic Environmental Research and Risk Assessment*, **31(9)**, 2401--2414.
 :::
 
 ```{=html}
@@ -135,6 +135,7 @@ I am an Assistant Professor at the [Department of Mathematics](http://math.hanya
 1. **S. Park** and H-S. Oh${}^\ast$ (2017). [Spatio-temporal analysis of particulate matter extremes in Seoul: use of multiscale approach.](http://dx.doi.org/10.1007/s00477-016-1376-6) *Stochastic Environmental Research and Risk Assessment*, **31(9)**, 2401--2414. `r text_spec("SCIE", background = "#990000", color = "#c894a8", bold = T)` `r text_spec("STAT-PROB", background = "#990000", color = "#c894a8", bold = T)`
 -->
 ```
+
 ```{=html}
 
 <!--
@@ -143,53 +144,55 @@ I am an Assistant Professor at the [Department of Mathematics](http://math.hanya
 ### Under Review
 -->
 ```
+
 ```{=html}
 <!--
 1. S. Lee, **S. Park** and Y. Lim${}^\ast$ (2021+). Prediction of extreme PM2.5 concentrations via extreme quantile regression. *Communications for Statistical Applications and Methods*, Accepted for publication.
 -->
 ```
+
 ```{=html}
 <!--
 1. S. Cho, Y-M. Kim, G. Seong, S. Park, **S. Park**, S-E. Lee and Y. Park${}^\ast$ (2022+). Analysis of on-ship transmission through cases of COVID-19 mass outbreak on Republic of Korea Navy Amphibious Warfare ship. *Epidemiology and Health]*.
 -->
 ```
+
 ## Presentations
 
 ### Talks and Posters
+
 ::: {}
+1.  Adaptive boosting on linear networks, [*IMS Asia Pacific Rim Meeting 2026*](https://ims-aprm2026.sta.cuhk.edu.hk/program/invited-paper-sessions), Hong Kong, Hong Kong, June 2026.
 
-1. Adaptive boosting on linear networks, [*IMS Asia Pacific Rim Meeting 2026*](https://ims-aprm2026.sta.cuhk.edu.hk/program/invited-paper-sessions), Hong Kong, Hong Kong, June 2026.
+2.  Characterizing local hazard scales of lightning strokes via nonparametric spatio-temporal Hawkes processes, *2026 The Korean Data Information Science Society Spring Conference*, Jeju, Korea, May 2026.
 
-1.  Characterizing local hazard scales of lightning strokes via nonparametric spatio-temporal Hawkes processes, *2026 The Korean Data Information Science Society Spring Conference*, Jeju, Korea, May 2026.
+3.  [Statistical modeling of water quality data on river networks](https://github.com/SeoncheolPark/seoncheolpark.github.io/blob/master/files/250724_Taiwan.pdf), [*2025 Workshop on Spatial Statistics and Related Fields*](https://www3.stat.sinica.edu.tw/wss2025/), Taipei, Taiwan, July 2025.
 
-1. [Statistical modeling of water quality data on river networks](https://github.com/SeoncheolPark/seoncheolpark.github.io/blob/master/files/250724_Taiwan.pdf), [*2025 Workshop on Spatial Statistics and Related Fields*](https://www3.stat.sinica.edu.tw/wss2025/), Taipei, Taiwan, July 2025.
+4.  [Clustering of mountain hiking GPS-trajectory data](https://webpageprodvm.ntu.edu.tw/IASC-ARS_Interim_2024/cp.aspx?n=190889), *IASC-ARS Interim Conference 2024*, Taipei, Taiwan, December 2024.
 
-1. [Clustering of mountain hiking GPS-trajectory data](https://webpageprodvm.ntu.edu.tw/IASC-ARS_Interim_2024/cp.aspx?n=190889), *IASC-ARS Interim Conference 2024*, Taipei, Taiwan, December 2024.
+5.  Estimation of marine heatwaves in the East Sea: The extreme value generalized additive model approach, *Asia Oceania Geosciences Society (AOGS) 2024 21^th^ Annual Meeting*, Pyeongchang, Korea, June 2024.
 
-1. Estimation of marine heatwaves in the East Sea: The extreme value generalized additive model approach, *Asia Oceania Geosciences Society (AOGS) 2024 21^th^ Annual Meeting*, Pyeongchang, Korea, June 2024.
+6.  Spatial statistical models for environmental data in Korea, *Japanese Joint Statistical Meeting 2022*, Tokyo, Japan, September 2022.
 
-1.  Spatial statistical models for environmental data in Korea, *Japanese Joint Statistical Meeting 2022*, Tokyo, Japan, September 2022.
+7.  Lifting scheme for streamflow data in river networks, *2022 The Korean Data Information Science Society Spring Conference*, Busan, Korea, May 2022.
 
-1.  Lifting scheme for streamflow data in river networks, *2022 The Korean Data Information Science Society Spring Conference*, Busan, Korea, May 2022.
+8.  Lifting scheme for streamflow data in river networks, *2021 The Korean Statistical Society Autumn Conference*, Seoul, Korea, November 2021.
 
-1.  Lifting scheme for streamflow data in river networks, *2021 The Korean Statistical Society Autumn Conference*, Seoul, Korea, November 2021.
+9.  Lifting scheme for streamflow data in river networks, *Bernoulli-IMS 10^th^ World Congress in Probability and Statistics*, Seoul, Korea, July 2021.
 
-1.  Lifting scheme for streamflow data in river networks, *Bernoulli-IMS 10^th^ World Congress in Probability and Statistics*, Seoul, Korea, July 2021.
+10. A new approach for modelling the spatial extent of agricultural drought, *The 55^th^ Canadian Meteorological and Oceanographic Society (CMOS) Congress*, Victoria, Canada, June 2021.
 
-1.  A new approach for modelling the spatial extent of agricultural drought, *The 55^th^ Canadian Meteorological and Oceanographic Society (CMOS) Congress*, Victoria, Canada, June 2021.
+11. Multiresolution analysis for spatio-temporal data, *5^th^ Institute of Mathematical Statistics Asia Pacific Rim Meeting*, Singapore, Singapore, June 2018.
 
-1.  Multiresolution analysis for spatio-temporal data, *5^th^ Institute of Mathematical Statistics Asia Pacific Rim Meeting*, Singapore, Singapore, June 2018.
+12. [Prediction of extremal precipitation: the use of quantile regression forests](http://www.eva2017.nl/program/scipro/friday/index.html), *10^th^ Extreme Value Analysis Conference*, Delft, Netherlands, June 2017.
 
-1.  [Prediction of extremal precipitation: the use of quantile regression forests](http://www.eva2017.nl/program/scipro/friday/index.html), *10^th^ Extreme Value Analysis Conference*, Delft, Netherlands, June 2017.
+13. Multiresolution analysis for spatio-temporal data. *2017 The Korean Statistical Society Spring Conference*, Seoul, Korea, May 2017.
 
-1.  Multiresolution analysis for spatio-temporal data. *2017 The Korean Statistical Society Spring Conference*, Seoul, Korea, May 2017.
+14. Multiscale modeling for particulate matter extremes. *2015 The Korean Statistical Society Autumn Conference*, Yongin, Korea, November 2015.
 
-1.  Multiscale modeling for particulate matter extremes. *2015 The Korean Statistical Society Autumn Conference*, Yongin, Korea, November 2015.
+15. [Multiscale modeling for particulate matter extremes in Seoul](http://data.si.re.kr/node/623). *The Seoul Institute Research Competition 2015*, Seoul, Korea, November 2015.
 
-1. [Multiscale modeling for particulate matter extremes in Seoul](http://data.si.re.kr/node/623). *The Seoul Institute Research Competition 2015*, Seoul, Korea, November 2015.
-
-1. Prediction of extreme particulate matter : the use of quantile regression forests. *2014 The Korean Statistical Society Autumn Conference*, Seoul, Korea, November 2014.
-
+16. Prediction of extreme particulate matter : the use of quantile regression forests. *2014 The Korean Statistical Society Autumn Conference*, Seoul, Korea, November 2014.
 :::
 
 ### With My Students
@@ -197,26 +200,23 @@ I am an Assistant Professor at the [Department of Mathematics](http://math.hanya
 ::: {}
 1.  Development of an R Package for longitudinal omics data analysis, *33rd International Biometric Conference*, Seoul, Korea, July 2026.
 
-1.  Development of an R package for the analysis of longitudinal omics data expression (종단 오믹스 자료 발현 분석을 위한 R 패키지 개발, with Haju Kang), *2025 The Korean Statistical Society Winter Conference*, Seoul, Korea, December 2025.
+2.  Development of an R package for the analysis of longitudinal omics data expression (종단 오믹스 자료 발현 분석을 위한 R 패키지 개발, with Haju Kang), *2025 The Korean Statistical Society Winter Conference*, Seoul, Korea, December 2025.
 
-1. Adaptive boosting on linear networks (with Seungyeon Lim), *2025 The Korean Statistical Society Summer Conference*, Gyeongju, Korea, June 2025.
+3.  Adaptive boosting on linear networks (with Seungyeon Lim), *2025 The Korean Statistical Society Summer Conference*, Gyeongju, Korea, June 2025.
 
-1. Outlier detection followed by fault type prediction: Two-Stage Approach (with Minju Kim and Seungyeon Lim), *2025 The Korean Statistical Society Summer Conference*, Gyeongju, Korea, June 2025.
+4.  Outlier detection followed by fault type prediction: Two-Stage Approach (with Minju Kim and Seungyeon Lim), *2025 The Korean Statistical Society Summer Conference*, Gyeongju, Korea, June 2025.
 
-1. Prediction of sharp change of particulate Matter in Seoul via quantile mapping (with Jeongeun Lee), *2022 The Korean Statistical Society Summer Conference*, Seoul, Korea, June 2022.
-
+5.  Prediction of sharp change of particulate Matter in Seoul via quantile mapping (with Jeongeun Lee), *2022 The Korean Statistical Society Summer Conference*, Seoul, Korea, June 2022.
 :::
 
 ## Awards
 
 ::: {}
-
 1.  Excellence award (3rd place), KSIAM-MathWorks problem challenge, *Korea Society for Industrial and Applied Mathematics*, Sep 2018.
 
-1.  Best oral presentation award (Pre-PhD): Multiresolution analysis for spatio-temporal data. *The Korean Statistical Society*, May 2017.
+2.  Best oral presentation award (Pre-PhD): Multiresolution analysis for spatio-temporal data. *The Korean Statistical Society*, May 2017.
 
-1.  Excellence award, [The Seoul Institute Research Competition 2015](http://data.si.re.kr/node/623), *The Seoul Institute*, November 2015.
-
+3.  Excellence award, [The Seoul Institute Research Competition 2015](http://data.si.re.kr/node/623), *The Seoul Institute*, November 2015.
 :::
 
 ## Grants
@@ -225,55 +225,55 @@ I am an Assistant Professor at the [Department of Mathematics](http://math.hanya
 
 - Outstanding Young Scientist Grants (우수신진연구), *Korean Ministry of Science and ICT*, April 2024 \~ March 2027.
 
--   Basic Science Research Program (기본연구), *Korean Ministry of Education*, June 2021 \~ August 2024.
+- Basic Science Research Program (기본연구), *Korean Ministry of Education*, June 2021 \~ August 2024.
 
 ### University Grants
 
--   Seoul–ERICA Collaborative Research Grant Program (서울-ERICA 공동연구 지원사업), *Hanyang University (HYU)*, June 2024 \~ May 2025.
+- Seoul–ERICA Collaborative Research Grant Program (서울-ERICA 공동연구 지원사업), *Hanyang University (HYU)*, June 2024 \~ May 2025.
 
--   Start-up Research Grant (신임교원 정착 연구 지원사업), *Hanyang University (HYU)*, March 2023 \~ August 2024.
+- Start-up Research Grant (신임교원 정착 연구 지원사업), *Hanyang University (HYU)*, March 2023 \~ August 2024.
 
--   Start-up Research Grant (신진교수 연구비 지원사업), *Chungbuk National University (CBNU)*, March 2021 \~ August 2022.
+- Start-up Research Grant (신진교수 연구비 지원사업), *Chungbuk National University (CBNU)*, March 2021 \~ August 2022.
 
 ### Scholarship
 
--   Sohn Dong-Joon Scholarship, *College of Natural Sciences (SNU)*, May 2016 \~ August 2019.
+- Sohn Dong-Joon Scholarship, *College of Natural Sciences (SNU)*, May 2016 \~ August 2019.
 
 ## Services
 
 ### Referee
 
--   Annals of Applied Statistics
+- Annals of Applied Statistics
 
--   Communications for Statistical Applications and Methods
+- Communications for Statistical Applications and Methods
 
--   Computational Statistics
+- Computational Statistics
 
--   Computational Statistics and Data Analysis
+- Computational Statistics and Data Analysis
 
--   Epidemiology and Health
+- Epidemiology and Health
 
--   Extremes
+- Extremes
 
--   Journal of Agricultural, Biological and Environmental Statistics
+- Journal of Agricultural, Biological and Environmental Statistics
 
--   Journal of the Korean Statistical Society
+- Journal of the Korean Statistical Society
 
--   Journal of the Royal Statistical Society: Series C
+- Journal of the Royal Statistical Society: Series C
 
--   Scientific Reports
+- Scientific Reports
 
--   Spatial Statistics
+- Spatial Statistics
 
--   Stochastic Environmental Research and Risk Assessment
+- Stochastic Environmental Research and Risk Assessment
 
--   Theoretical and Applied Climatology
+- Theoretical and Applied Climatology
 
 ### Professional Services
 
--  Member of the Council, Korean Statistical Society (한국통계학회 평의원), January 2024 \~
+- Member of the Council, Korean Statistical Society (한국통계학회 평의원), January 2024 \~
 
--  Member, Seoul Metropolitan Government Smart City Committee (서울특별시 스마트도시위원회 위원), September 2024 \~
+- Member, Seoul Metropolitan Government Smart City Committee (서울특별시 스마트도시위원회 위원), September 2024 \~
 
 ## Teaching
 
@@ -281,52 +281,52 @@ I am an Assistant Professor at the [Department of Mathematics](http://math.hanya
 
 #### Undergraduate Courses
 
--   Statistical Computing / Statistical Methods for Data Analysis (2023 Fall, 2024 Fall, 2025 Fall, 2026 Fall)
+- Statistical Computing / Statistical Methods for Data Analysis (2023 Fall, 2024 Fall, 2025 Fall, 2026 Fall)
 
--   Introduction to Regression Analysis (2024 Spring, 2026 Spring)
+- Introduction to Regression Analysis (2024 Spring, 2026 Spring)
 
--   Artificial Intelligence and Machine Learning (2023 Spring, 2024 Spring, 2025 Spring)
+- Artificial Intelligence and Machine Learning (2023 Spring, 2024 Spring, 2025 Spring)
 
 #### Graduate Courses
 
--   Regression Analysis (2024 Spring, 2026 Spring)
+- Regression Analysis (2024 Spring, 2026 Spring)
 
--   Nonparametric Statistics (2024 Fall, 2026 Fall)
+- Nonparametric Statistics (2024 Fall, 2026 Fall)
 
--   Linear Models (2025 Spring)
+- Linear Models (2025 Spring)
 
--   Statistical Data Science (2023 Fall, 2025 Fall)
+- Statistical Data Science (2023 Fall, 2025 Fall)
 
--   Seminar in Recent Development of Applied Statistics (2023 Spring)
+- Seminar in Recent Development of Applied Statistics (2023 Spring)
 
 ### Chungbuk National University
 
 #### Undergraduate Courses
 
--   Elementary Probability Theory (2022 Spring)
+- Elementary Probability Theory (2022 Spring)
 
--   Regression Analysis (2021 Spring, 2022 Spring)
+- Regression Analysis (2021 Spring, 2022 Spring)
 
--   Statistical Simulation (2021 Spring)
+- Statistical Simulation (2021 Spring)
 
--   Insurance Statistics (2021 Fall)
+- Insurance Statistics (2021 Fall)
 
--   Financial Statistics (2021 Fall)
+- Financial Statistics (2021 Fall)
 
--   Financial and Insurance Statistics (2022 Fall)
+- Financial and Insurance Statistics (2022 Fall)
 
--   Spatial Statistics (2022 Fall)
+- Spatial Statistics (2022 Fall)
 
 #### Graduate Courses
 
--   Topics in Regression Analysis (2022 Spring)
+- Topics in Regression Analysis (2022 Spring)
 
--   Statistical Methodology (2021 Spring)
+- Statistical Methodology (2021 Spring)
 
--   Machine Learning Methodology (2022 Fall)
+- Machine Learning Methodology (2022 Fall)
 
--   Deep Learning (2021 Fall)
-:::
+- Deep Learning (2021 Fall)
+:::::::
 
 ## Contact Me
 
