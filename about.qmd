@@ -198,7 +198,7 @@ I am an Assistant Professor at the [Department of Mathematics](http://math.hanya
 ### With My Students
 
 ::: {}
-1.  Development of an R Package for longitudinal omics data analysis, *33rd International Biometric Conference*, Seoul, Korea, July 2026.
+1.  Development of an R Package for longitudinal omics data analysis (with Haju Kang), *33rd International Biometric Conference*, Seoul, Korea, July 2026.
 
 2.  Development of an R package for the analysis of longitudinal omics data expression (종단 오믹스 자료 발현 분석을 위한 R 패키지 개발, with Haju Kang), *2025 The Korean Statistical Society Winter Conference*, Seoul, Korea, December 2025.
 
