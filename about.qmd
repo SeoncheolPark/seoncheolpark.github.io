@@ -75,7 +75,7 @@ I am an Assistant Professor at the [Department of Mathematics](http://math.hanya
 
 ## Research Interests
 
-- Spatio-temporal data analysis and extreme value statistics, application to environmental and public health data
+- Spatio-temporal data analysis and statistics of extreme values, application to environmental and public health data
 
 ## Academic Works
 
@@ -280,6 +280,8 @@ I am an Assistant Professor at the [Department of Mathematics](http://math.hanya
 ### Hanyang University
 
 #### Undergraduate Courses
+
+- Calculus I (2026 Winter)
 
 - Statistical Computing / Statistical Methods for Data Analysis (2023 Fall, 2024 Fall, 2025 Fall, 2026 Fall)
 

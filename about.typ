@@ -425,7 +425,7 @@ I am an Assistant Professor at the #link("http://math.hanyang.ac.kr/")[Departmen
 
 = Research Interests
 <research-interests>
-- Spatio-temporal data analysis and extreme value statistics, application to environmental and public health data
+- Spatio-temporal data analysis and statistics of extreme values, application to environmental and public health data
 
 = Academic Works
 <academic-works>
@@ -591,6 +591,8 @@ I am an Assistant Professor at the #link("http://math.hanyang.ac.kr/")[Departmen
 <hanyang-university>
 === Undergraduate Courses
 <undergraduate-courses>
+- Calculus I (2026 Winter)
+
 - Statistical Computing / Statistical Methods for Data Analysis (2023 Fall, 2024 Fall, 2025 Fall, 2026 Fall)
 
 - Introduction to Regression Analysis (2024 Spring, 2026 Spring)
