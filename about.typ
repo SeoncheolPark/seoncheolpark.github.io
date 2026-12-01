@@ -597,10 +597,12 @@ I am an Assistant Professor at the #link("http://math.hanyang.ac.kr/")[Departmen
 
 - Introduction to Regression Analysis (2024 Spring, 2026 Spring)
 
-- Artificial Intelligence and Machine Learning (2023 Spring, 2024 Spring, 2025 Spring)
+- Artificial Intelligence and Machine Learning (2023 Spring, 2024 Spring, 2025 Spring, 2027 Spring)
 
 === Graduate Courses
 <graduate-courses>
+- Inferential Statistics (2027 Spring)
+
 - Regression Analysis (2024 Spring, 2026 Spring)
 
 - Nonparametric Statistics (2024 Fall, 2026 Fall)
