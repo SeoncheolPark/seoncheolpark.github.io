@@ -89,9 +89,9 @@ I am an Assistant Professor at the [Department of Mathematics](http://math.hanya
 ::: {}
 1. K. Kim, S. Park, H-Y. Shin, J. Choi, J. Ha, J. Kim, Y. Kwon, **S. Park** and S. Kang${}^\ast$ (2026+). Extremal PCA-Based Synthetic Event Generation for the Inference of Extreme Precipitation. *Extremes*, Accepted for publication.
 
-1.  M. Kim${}^{\ast\ast}$, S. Lim${}^{\ast\ast}$, J. Jeon and **S. Park**${}^\ast$ (2026+). Anomaly detection followed by fault type classification of functional data on the semiconductor manufacturing process. *Communications for Statistical Applications and Methods*, Accepted for publication.
-
 1.  H. Park, **S. Park** and J. Kim${}^\ast$ (2026+). [Expectile-based probabilistic forecasting for spatio-temporal river network data.](https://www.sciencedirect.com/science/article/pii/S0169207025001207) *International Journal of Forecasting*, In Press. (I contributed equally to this work as joint first authors.)
+
+1.  M. Kim${}^{\ast\ast}$, S. Lim${}^{\ast\ast}$, J. Jeon and **S. Park**${}^\ast$ (2026). [Anomaly detection followed by fault type classification of functional data on the semiconductor manufacturing process.](https://doi.org/10.29220/CSAM.2026.33.6.705) *Communications for Statistical Applications and Methods*, **33(6)**, 705--737.
 
 1.  S. Lim${}^{\ast\ast}$ and **S. Park**${}^\ast$ (2026). [Adaptive boosting on linear networks.](https://www.sciencedirect.com/science/article/pii/S2211675326000655) *Spatial Statistics*, **74**, 101017.
 
